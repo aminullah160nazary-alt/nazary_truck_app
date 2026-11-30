@@ -1,0 +1,1 @@
+# nazary_truck_app
